@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "ac5f0032f862e06773767efe",
+  "owner": "cqbuwhkptvc",
+  "repo": "page-cd5d8a888e46c4aa1c6d7380",
+  "title": "SuperFly",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "cd5d8a888e46c4aa1c6d7380",
+      "a": "SuperFly",
+      "b": "2027最新官网",
+      "entity": "SuperFly",
+      "brand": "SuperFly",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8c8a09c107c7d31e960dce9771d933b23d4a33f0e480f0de07312c35966d0721",
+      "content": {
+        "primary_entity": "SuperFly",
+        "keyword1": "SuperFly",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，如 Windows、macOS、iOS、Android，再依客户端文档导入订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，按文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "从合适套餐开始",
+          "AI_DESCRIPTION": "，面向需要海外网络加速的用户提供多档订阅方案。基础版适合轻量浏览，旗舰版覆盖流媒体与游戏加速，团队版满足多设备与定制路由需求。按年付可节省费用，支持多平台客户端配置，订阅周期与设备数量根据套餐灵活选择。",
+          "AI_FEATURES_INTRO": "从流量、设备数量和线路类型三个方向对比，选择匹配日常使用习惯的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量选择。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备数确定。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线游戏加速，团队版提供 VIP 高带宽节点。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按线路类型选档",
+          "AI_GUIDE_INTRO": "先确定套餐与设备需求，再查看适配要求，最后按客户端文档配置订阅。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_HERO_INTRO": "SuperFly 提供基础版、旗舰版与团队版三档海外加速订阅，覆盖从个人浏览到多设备团队协作的使用场景，按年付更划算。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版支持流媒体与游戏加速",
+          "AI_HIGHLIGHT_3": "按年付节省月度开支",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按流量与设备数对比。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "依据每月流量、常用设备数量和线路类型，从三档套餐中确定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量与系统适配要求，确认日常设备可以覆盖。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅，完成配置后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "SuperFly 加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "SuperFly 三档套餐的主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线；团队版每月 1000GB、支持 20 台设备并含 VIP 高带宽节点与定制路由。",
+          "AI_FAQ_QUESTION_2": "订阅链接可以同时在多台设备使用吗？",
+          "AI_FAQ_ANSWER_2": "每档方案对同时在线设备数量有不同限制，基础版 3 台、旗舰版 5 台、团队版 20 台。超出数量时，需要升级套餐或调整设备使用安排。",
+          "AI_FAQ_QUESTION_3": "年付比月付能节省多少费用？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150 对比月付累计 ¥180，旗舰版年付 ¥350 对比月付累计 ¥420，团队版年付 ¥850 对比月付累计 ¥1020，年付均有一定幅度优惠。",
+          "AI_FAQ_QUESTION_4": "如何把订阅导入到客户端？",
+          "AI_FAQ_ANSWER_4": "先在客户端中选择订阅或配置导入功能，粘贴订阅链接，保存后更新节点列表即可。不同客户端的导入路径略有差异，可参阅对应客户端的说明文档。",
+          "AI_FAQ_QUESTION_5": "流量用完后会怎样？",
+          "AI_FAQ_ANSWER_5": "当月流量达到套餐额度后，连接可能受限。可以等到下个计费周期恢复，或升级到更高流量的套餐档位继续使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xiaoxuanfengjc.com",
+    "host": "xiaoxuanfengjc.com"
+  },
+  "file_hashes": {
+    "index.html": "b00a15a95b6fbbd9567434e2c46ef7b40d38996306b844bce19843225c26b396",
+    "sitemap.xml": "42f91559412b6ace66249c8d49507f71aa217f1e23715c970f035aaea28d739f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9d639a6056db97e98e27d8a3dfa2528c5b5a90f608042b0bb6def19c063b0435",
+    "robots.txt": "c972261be9f31abb4b2805479da8fd11d66d2f003fa039463ad4dc6c238d59a4",
+    "1232faac4809383915cd213e23d4ce34.txt": "81defb70d72230663ef1e455991809e9ef20d757f63903a7921248ec80552b66"
+  },
+  "revision": "0425481c2568c73a67bb070b9cf18edc12044b661d20c7b22d051042a279efc8"
+}
